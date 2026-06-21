@@ -1,0 +1,6 @@
+{
+  "name": "AI Code Reviewer",
+  "description": "A neo-brutalist code analysis platform with real-time repository reviews, live fix previews, security insights, and strictness engines powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
